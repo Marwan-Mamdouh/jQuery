@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script type="text/javascript" src="http://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./src/script.js"></script>
+</head>
+
+<body>
+    <section>
+        <input type="button" value="About">
+        <input type="button" value="Gallery">
+        <input type="button" value="Services">
+        <input type="button" value="Complain">
+        <hr>
+    </section>
+    <div class="About" hidden>
+        <h2>Story about snow man</h2>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum, optio rerum neque voluptatem obcaecati
+            ratione nemo molestiae omnis! Maiores facere totam eveniet accusamus similique aspernatur nesciunt illo
+            minima, mollitia velit?</p>
+    </div>
+    <div class="Gallery" hidden> <!--  -->
+        <img src="./assets/images/left.png" alt="left-btn">
+        <img src="./assets/images/1.jpg" alt="snow man" class="main-img">
+        <img src="./assets/images/right.png" alt="right-btn">
+    </div>
+    <div class="Services" hidden>
+        <ul class="slides" hidden>
+            <li>service 1</li>
+            <li>service 2</li>
+            <li>service 3</li>
+        </ul>
+    </div>
+    <div class="Complain" hidden>
+        <form action="" method="get">
+            <div class="centerdInput">
+                <label for="username">Name</label>
+                <input type="text" name="username" id="username">
+            </div>
+            <div class="centerdInput">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email">
+            </div>
+            <div class="centerdInput">
+                <label for="phone">Phone</label>
+                <input type="number" name="phone" id="phone">
+            </div>
+            <div class="centerdInput">
+                <textarea name="complain" id="complain" rows="8" cols="25">tell us about your complain</textarea>
+            </div>
+            <div class="centerdInput">
+                <input type="button" value="send" id="send-btn">
+            </div>
+        </form>
+    </div>
+    <div class="userData" hidden>
+        <p class="username"></p>
+        <p class="email"></p>
+        <p class="phone"></p>
+        <p class="complain"></p>
+        <br>
+        <div class="centerdInput">
+            <input type="button" value="back" class="back-btn">
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
